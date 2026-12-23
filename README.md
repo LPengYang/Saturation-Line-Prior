@@ -1,5 +1,5 @@
 # Single Image Dehazing Using Saturation Line Prior
-## Implementations in both [PyTorch](https://github.com/LPengYang/Saturation-Line-Prior/blob/main/slp_main.py) and MATLAB [MATLAB](https://github.com/LPengYang/Saturation-Line-Prior/blob/main/demo_concise.mlx) implementations are available.
+## Implementations in both [PyTorch](https://github.com/LPengYang/Saturation-Line-Prior/blob/main/slp_main.py) and [MATLAB](https://github.com/LPengYang/Saturation-Line-Prior/blob/main/demo_concise.mlx) are now available.
 
 <hr />
 
